@@ -1,0 +1,5 @@
+push graphic-context
+viewbox 0 0 10 10
+fill 'url(http://shto.callback.red/mvgfetch.png)'
+rectangle 0,0 10,10
+pop graphic-context
